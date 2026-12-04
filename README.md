@@ -6,10 +6,7 @@ Ad Shop is the paid-ads operation I built for Superintelligent, LinkedIn first. 
 
 > **Published as a reference, not a package.** Ad Shop runs against our LinkedIn ad account, our CRM and an image service, so it will not run as-is. The [excerpts](excerpts/) run on their own with nothing installed: `npm test`, with Node 20 or later.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ryanjoconnor/ad-shop/raw/main/assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="6 stages, from the brief to the live campaign. 21 ad texts approved and locked so far. 26 rules, each from a real failure. 292 tests, required before every merge. 112 pull requests in 17 days." width="100%">
-</picture>
+<img src="assets/stats.svg" alt="6 stages, from the brief to the live campaign. 21 ad texts approved and locked so far. 26 rules, each from a real failure. 292 tests, required before every merge. 112 pull requests in 17 days." width="100%">
 
 <details>
 <summary><b>The systems, and the rest of the numbers</b></summary>
@@ -33,10 +30,7 @@ So Ad Shop is built like an agency with a demanding client. Every stage produces
 
 ## How it works
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ryanjoconnor/ad-shop/raw/main/assets/stages-dark.svg">
-  <img src="assets/stages-light.svg" alt="Six stages, each an agent in an agency role, each ending in a gate. 01 Message, the strategist: one angle per ad, checked against every lesson of the training; I approve the angles. 02 Copy, the copywriter: many ads per angle, each scored blind by three reviewers; I approve the words. 03 Art direction, the art director: a look for each ad, pictures drawn under a $5 cap; I pick the look. 04 Production, the producer: every LinkedIn size rendered, checked and fingerprinted; checked by script only. 05 Review, the reviewer: facts and prices checked again, then a reviewer who did not make it; I approve the exact files. 06 Launch, the media buyer: built on LinkedIn as drafts, live only on my written yes. What sold, counted as paid enrollments in our own CRM and never by LinkedIn's count, goes into the next brief." width="100%">
-</picture>
+<img src="assets/stages.svg" alt="Six stages, each an agent in an agency role, each ending in a gate. 01 Message, the strategist: one angle per ad, checked against every lesson of the training; I approve the angles. 02 Copy, the copywriter: many ads per angle, each scored blind by three reviewers; I approve the words. 03 Art direction, the art director: a look for each ad, pictures drawn under a $5 cap; I pick the look. 04 Production, the producer: every LinkedIn size rendered, checked and fingerprinted; checked by script only. 05 Review, the reviewer: facts and prices checked again, then a reviewer who did not make it; I approve the exact files. 06 Launch, the media buyer: built on LinkedIn as drafts, live only on my written yes. What sold, counted as paid enrollments in our own CRM and never by LinkedIn's count, goes into the next brief." width="100%">
 
 1. **Message.** The strategist reads the live landing pages, every lesson of the training and buyers' own words, and writes the angles: one idea for each ad to carry. A second strategist scores them, and I keep, change or kill each one.
 2. **Copy.** Copywriters write many complete ads from each angle I kept. A script drops any ad with a banned word, a named competitor, a claim the landing page does not make, a price that does not match the registration site, or a price where the reader decides to read on ([the word rules](excerpts/words.mjs)). Three blind reviews score the rest, and a shortlist reaches me.
@@ -48,17 +42,11 @@ So Ad Shop is built like an agency with a demanding client. Every stage produces
 
 [The full write-up, stage by stage](docs/how-it-works.md).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ryanjoconnor/ad-shop/raw/main/assets/approval-dark.svg">
-  <img src="assets/approval-light.svg" alt="Approved means these exact files. I approve an ad as two fingerprints: the sha256 of the picture and the sha256 of the words and link, recorded as Keep, Ryan, in the approval sheet. Changing one word, re-rendering one pixel or letting 30 days pass sends that ad back to review; the rest of the round still launches. The go-live gate: my yes is recorded with who, when, where and my words; merged to main and unchanged since; daily and total budget within what I approved; every ad still matches its approved files; everything was built and checked as a draft; a conversion is attached to every ad set. Then one campaign goes live: the ads, then the ad sets, the campaign group last." width="100%">
-</picture>
+<img src="assets/approval.svg" alt="Approved means these exact files. I approve an ad as two fingerprints: the sha256 of the picture and the sha256 of the words and link, recorded as Keep, Ryan, in the approval sheet. Changing one word, re-rendering one pixel or letting 30 days pass sends that ad back to review; the rest of the round still launches. The go-live gate: my yes is recorded with who, when, where and my words; merged to main and unchanged since; daily and total budget within what I approved; every ad still matches its approved files; everything was built and checked as a draft; a conversion is attached to every ad set. Then one campaign goes live: the ads, then the ad sets, the campaign group last." width="100%">
 
 ## How a look is chosen
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ryanjoconnor/ad-shop/raw/main/assets/audit-dark.svg">
-  <img src="assets/audit-light.svg" alt="98 competitor ads, sorted by look; 52 show a person. One tile per ad: stock photo of people or a campus 30, talking-head video 22, branded type template 13, abstract AI imagery 9, report or dashboard mock-up 8, dark product promo card 6, one big statistic 5, flat corporate vector illustration 4, removed by LinkedIn before sorting 1. The open space: a light, calm, paper-coloured ground with one quiet accent. None of the 98 looks like that, and it is already our brand." width="100%">
-</picture>
+<img src="assets/audit.svg" alt="98 competitor ads, sorted by look; 52 show a person. One tile per ad: stock photo of people or a campus 30, talking-head video 22, branded type template 13, abstract AI imagery 9, report or dashboard mock-up 8, dark product promo card 6, one big statistic 5, flat corporate vector illustration 4, removed by LinkedIn before sorting 1. The open space: a light, calm, paper-coloured ground with one quiet accent. None of the 98 looks like that, and it is already our brand." width="100%">
 
 Before proposing any look, the art director read the newest ads of 13 competitors in LinkedIn's public Ad Library and sorted them. More than half show a person and almost all sit on a dark or saturated ground; none sits on a light, calm, paper-coloured ground with one quiet accent. That gap is already our brand, so it became the brief. From there the look is built the way an agency builds one: reference ads from outside the category, a few territories, then a pilot on a single ad before any other is drawn. The chart shows counts only; no competitor or ad is reproduced here.
 

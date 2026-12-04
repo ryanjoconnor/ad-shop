@@ -367,9 +367,8 @@ def audit(theme):
 
 if __name__ == "__main__":
     write(f"{OUT}/hero.svg", hero())
-    for th in ("light", "dark"):
-        write(f"{OUT}/stats-{th}.svg", stats(th))
-        write(f"{OUT}/stages-{th}.svg", stages(th))
-        write(f"{OUT}/approval-{th}.svg", approval(th))
-        write(f"{OUT}/audit-{th}.svg", audit(th))
+    write_themed(f"{OUT}/stats.svg", stats)
+    write_themed(f"{OUT}/stages.svg", stages)
+    write_themed(f"{OUT}/approval.svg", approval)
+    write_themed(f"{OUT}/audit.svg", audit)
     print("wrote", OUT)
