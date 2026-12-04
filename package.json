@@ -1,0 +1,8 @@
+{
+  "name": "ad-shop-case-study",
+  "private": true,
+  "description": "Runnable excerpts from Ad Shop, a paid-ads agency run by agents, with a human client who signs off at every stage.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test excerpts/*.test.mjs" }
+}
