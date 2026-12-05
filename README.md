@@ -6,10 +6,8 @@ Ad Shop is the paid-ads operation I built for Superintelligent, LinkedIn first. 
 
 > **Published as a reference, not a package.** Ad Shop runs against our LinkedIn ad account, our CRM and an image service, so it will not run as-is. The [excerpts](excerpts/) run on their own with nothing installed: `npm test`, with Node 20 or later.
 
-<img src="assets/stats.svg" alt="6 stages, from the brief to the live campaign. 21 ad texts approved and locked so far. 26 rules, each from a real failure. 292 tests, required before every merge. 112 pull requests in 17 days." width="100%">
-
 <details>
-<summary><b>The systems, and the rest of the numbers</b></summary>
+<summary><b>The systems, and the details</b></summary>
 
 | | |
 |---|---|

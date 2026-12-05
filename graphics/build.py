@@ -78,15 +78,6 @@ def hero():
                       desc="A LinkedIn ad drawn as a specification, with six rules numbered on it: the hook fits before see more; every claim is a line from the landing page; no price where the reader decides to read on; words kept clear of LinkedIn's buttons; approved as these exact files, by hash; and a draft until my yes is recorded.")
 
 
-def stats(theme):
-    return stat_strip(theme, [
-        ("6", None, ["stages, from the brief", "to the live campaign"]),
-        ("21", None, ["ad texts approved", "and locked so far"]),
-        ("26", None, ["rules, each from", "a real failure"]),
-        ("292", None, ["tests, required", "before every merge"]),
-        ("112", None, ["pull requests", "in 17 days"]),
-    ], title="Ad Shop at a glance",
-        desc="6 stages, from the brief to the live campaign. 21 ad texts approved and locked so far. 26 rules, each from a real failure. 292 tests, required before every merge. 112 pull requests in 17 days.")
 
 
 STAGES = [
@@ -367,7 +358,6 @@ def audit(theme):
 
 if __name__ == "__main__":
     write(f"{OUT}/hero.svg", hero())
-    write_themed(f"{OUT}/stats.svg", stats)
     write_themed(f"{OUT}/stages.svg", stages)
     write_themed(f"{OUT}/approval.svg", approval)
     write_themed(f"{OUT}/audit.svg", audit)
