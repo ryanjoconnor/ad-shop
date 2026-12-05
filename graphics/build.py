@@ -72,7 +72,7 @@ def hero():
         b.append(f"<g class='pop p{i} anim'>" + marker(1046, ny - 5, i)
                  + lines(1066, ny, rows, size=15, lh=20, weight=500, fill=p, opacity=.88) + "</g>")
     return agent_hero(card=CARD, eyebrow_fill=RED, label="PAID ADS", name="Ad Shop",
-                      subtitle=["An ad agency run by agents,", "with me as the client."], numeral="03",
+                      subtitle=["An ad agency run by agents,", "with me as the client."],
                       right="<g transform='translate(-24 0)'>" + "\n".join(b) + "</g>", css=css,
                       title="Ad Shop: an ad agency run by agents, with me as the client.",
                       desc="A LinkedIn ad drawn as a specification, with six rules numbered on it: the hook fits before see more; every claim is a line from the landing page; no price where the reader decides to read on; words kept clear of LinkedIn's buttons; approved as these exact files, by hash; and a draft until my yes is recorded.")
